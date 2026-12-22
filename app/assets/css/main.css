@@ -1,0 +1,61 @@
+:root {
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-solid: #ffffff;
+  --surface-glass: rgba(255, 255, 255, 0.84);
+  --surface-muted: #f1eff4;
+  --ink: #14141a;
+  --ink-muted: #525260;
+  --border: rgba(20, 20, 26, 0.09);
+
+  --accent-burger: #2563eb;
+  --accent-acai: #7c2ae8;
+  --accent-sorvete: #38bdf8;
+  --accent-milkshake: #ec4899;
+
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 9999px;
+
+  --shadow-soft: 0 12px 32px -12px rgba(15, 10, 24, 0.18);
+  --shadow-hover: 0 20px 44px -14px rgba(15, 10, 24, 0.28);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background-color: #160c18;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 56px);
+}
+
+.display-font {
+  font-family: var(--font-display);
+}
